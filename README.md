@@ -2,6 +2,9 @@
 
 Python ve PySide6 ile geliştirilen, koyu temalı, bağımsız masaüstü çeviri uygulaması.
 
+![ceviri_programi](ceviri.png)
+
+
 Uygulama metinlerin kaynak dilini otomatik algılar ve İngilizce ↔ Türkçe çeviri yapar. Uzun metinleri daha küçük isteklere ayırarak sırayla işler; çeviri ilerlemesini, kısmi sonucu ve hata durumlarını arayüzde gösterir.
 
 > **Durum:** Hobi amaçlı geliştirilen erken sürüm. Çeviri için kullanılan Google Translate web uç noktası resmî ve garantili bir API değildir; davranışı veya erişilebilirliği değişebilir.
